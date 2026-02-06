@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# XAMPP / Local config
+config.local.php
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error_log
+.claude/

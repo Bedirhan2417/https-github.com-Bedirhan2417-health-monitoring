@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# HTTPS yönlendirme (production için)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# index.php varsayılan dosya
+DirectoryIndex index.php
+
+# PHP hata gösterimi (production'da kapatılabilir)
+php_flag display_errors Off
+php_flag log_errors On
